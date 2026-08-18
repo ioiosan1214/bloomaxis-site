@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>企業理念 | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社の企業理念・Mission・Vision・6つの行動指針をご紹介します。">
+  <meta property="og:title" content="企業理念 | Bloom Axis合同会社">
+  <meta property="og:description" content="可能性に、成長の軸を。Bloom Axisの企業理念と行動指針。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/philosophy.html">
+  <link rel="canonical" href="https://bloomaxis.jp/philosophy.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ 企業理念ページ固有スタイル ============ */
+
+    /* このページのpage-heroはphilo-wrapの固定背景に統合 */
+    .philo-wrap .page-hero {
+      background: transparent !important;
+    }
+
+    /* 背景固定ラッパー — 桜画像を最背面に固定 */
+    .philo-wrap {
+      position: relative;
+      overflow: hidden;
+      background-color: #0a1528;
+      background-image: url('images/philosophy-bg.png');
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center top;
+    }
+    /* iOS Safariはfixed非対応のためscrollにfallback */
+    @supports (-webkit-touch-callout: none) {
+      .philo-wrap { background-attachment: scroll; }
+    }
+
+    /* 動画は背景画像の直上（絶対配置） */
+    .philo-bg-video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      opacity: 0.5;
+      /* 圧縮ノイズを見せないためのぼかし（拡大でエッジのぼけを画面外へ逃がす） */
+      filter: blur(6px);
+      transform: scale(1.07);
+    }
+
+    /* 暗いオーバーレイ — 動画・画像を暗くする */
+    .philo-wrap::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 12, 28, 0.76);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* テキスト全体に薄いシャドウで背景から浮かせる */
+    .philo-wrap h1,
+    .philo-wrap h2,
+    .philo-wrap h3,
+    .philo-wrap p,
+    .philo-wrap .sec-label {
+      text-shadow: 0 1px 16px rgba(0,0,0,0.5);
+    }
+
+    /* セクション自体を前面に（オーバーレイより確実に上） */
+    .philo-wrap .page-hero,
+    .philo-wrap .philosophy,
+    .philo-wrap .values-block {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* 2セクションは背景透過 — .philo-wrapの背景を透過して見せる */
+    .philosophy {
+      background: transparent;
+      padding: 88px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+    .philosophy::after {
+      content: '';
+      position: absolute;
+      top: -220px; right: -160px;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242,139,167,0.07) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .philosophy .container { position: relative; z-index: 1; }
+    .philosophy .sec-label { color: var(--pink); }
+    .philosophy-slogan {
+      font-size: clamp(32px, 5vw, 60px);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+    .philosophy-slogan .accent { color: var(--pink); }
+    .philosophy-desc {
+      font-size: 15px;
+      color: rgba(255,255,255,0.82);
+      line-height: 2.2;
+      max-width: 640px;
+      margin-bottom: 56px;
+    }
+    .mvv-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      max-width: 880px;
+    }
+    .mvv-card {
+      border-left: 2px solid var(--pink);
+      padding: 6px 0 6px 28px;
+    }
+    .mvv-card .mvv-en {
+      display: block;
+      font-family: var(--font-en);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 10px;
+    }
+    .mvv-card p { font-size: 15.5px; font-weight: 500; color: rgba(255,255,255,0.95); line-height: 2.1; margin-bottom: 12px; }
+    .mvv-card .mvv-desc { font-size: 13.5px; font-weight: 400; color: rgba(255,255,255,0.75); line-height: 2; margin-bottom: 0; }
+
+    /* Values — 背景は.philo-wrapが持つので透過 */
+    .values-block {
+      background: transparent;
+      padding: 56px 0 100px;
+    }
+    .values-block .sec-label { color: var(--pink); }
+    .values-block .sec-title { color: var(--white); margin-bottom: 56px; }
+    .val-grid {
+      display: flex;
+      flex-direction: column;
+      max-width: 100%;
+    }
+    .val-item {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      column-gap: 56px;
+      padding: 44px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.10);
+      align-items: start;
+      max-width: 78%;
+    }
+    .val-item:first-child { border-top: 1px solid rgba(255,255,255,0.10); }
+    /* 奇数：左寄り、偶数：右寄り */
+    .val-item:nth-child(odd)  { margin-right: auto; }
+    .val-item:nth-child(even) { margin-left: auto; }
+    .val-left { padding-top: 8px; }
+    .val-en {
+      font-family: var(--font-en);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--pink);
+      display: block;
+    }
+    .val-right {}
+    .val-item h3 {
+      font-size: clamp(20px, 2.4vw, 28px);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.5;
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+    }
+    .val-item p { font-size: 14px; color: rgba(255,255,255,0.78); line-height: 2.0; }
+
+    /* このセクション内はテキストを強めにスライドさせる */
+    .philosophy .fade,
+    .values-block .fade {
+      transform: translateY(52px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .philosophy .fade.in,
+    .values-block .fade.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* レスポンシブ */
+    @media (max-width: 860px) {
+      .philosophy { padding: 56px 0 40px; }
+      .philosophy-slogan { margin-bottom: 18px; }
+      .philosophy-desc { margin-bottom: 32px; font-size: 13.5px; }
+      .mvv-grid { grid-template-columns: 1fr; gap: 20px; }
+      .mvv-card { padding: 4px 0 4px 20px; }
+      .values-block { padding: 40px 0 52px; }
+      .val-item {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+        padding: 32px 0;
+        max-width: 100%;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+      }
+      .val-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 14px;
+        padding-top: 0;
+      }
+      .val-item h3 { font-size: clamp(18px, 5vw, 22px); margin-bottom: 10px; }
+      .val-item p { font-size: 13px; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html">事業内容</a>
+      <a href="philosophy.html" class="active">企業理念</a>
+      <a href="about.html">会社概要</a>
+      <a href="recruit.html">採用情報</a>
+      <a href="partnership.html">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ヒーロー + 企業理念 + 行動指針（背景固定ラッパー） ============ -->
+<div class="philo-wrap">
+
+  <!-- 背景動画（完成したら video/philosophy-bg.mp4 に差し替え） -->
+  <video class="philo-bg-video" autoplay muted loop playsinline>
+    <source src="video/philosophy-bg.mp4" type="video/mp4">
+  </video>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">Philosophy</span>
+    <h1>企業理念</h1>
+    <p class="lead">Bloom Axisが大切にする考え方と、行動の軸をご紹介します。</p>
+  </div>
+</div>
+
+<section class="philosophy" id="philosophy">
+  <div class="container">
+    <span class="sec-label fade" data-delay="0">Our Philosophy</span>
+    <h2 class="philosophy-slogan fade" data-delay="80">可能性に、<span class="accent">成長の軸を。</span></h2>
+    <p class="philosophy-desc fade" data-delay="180">Bloom Axisは、広告・SNS・Web・AI・補助金支援を通じて、事業の成長導線を設計・実行する会社です。クライアントの可能性を見つけ、伝わる形に整え、成果につながる仕組みへ開花させます。</p>
+    <div class="mvv-grid">
+      <div class="mvv-card fade" data-delay="100">
+        <span class="mvv-en">Mission</span>
+        <p>マーケティングとテクノロジーの力で、事業の成長導線をつくる。</p>
+        <p class="mvv-desc">広告・SNS・Web・AI・補助金支援を、分断なく一貫して設計・実行する。感覚に頼らない再現性ある仕組みで、クライアントの成長を積み上げます。</p>
+      </div>
+      <div class="mvv-card fade" data-delay="240">
+        <span class="mvv-en">Vision</span>
+        <p>挑戦する事業者が、正しい仕組みで成長できる社会をつくる。</p>
+        <p class="mvv-desc">選択肢が多い時代だからこそ、正しい軸が必要です。Bloom Axisは複雑な手段を整理し、どんな規模の事業でも継続的に成長できる仕組みをつくります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Values（行動指針） ============ -->
+<section class="values-block" id="values">
+  <div class="container">
+    <div class="sec-head fade" data-delay="0">
+      <span class="sec-label">行動指針</span>
+      <h2 class="sec-title">大切にしていること</h2>
+    </div>
+    <div class="val-grid">
+      <div class="val-item fade" data-delay="0">
+        <div class="val-left">
+          <span class="val-en">Axis First</span>
+        </div>
+        <div class="val-right">
+          <h3>まず、軸から決める。</h3>
+          <p>何をやるか以上に、何をやらないかが重要だと思っている。流行っているから、安いから、で手を広げた先に成果は来ない。本当に必要なものを最初に整理するところから始める。</p>
+        </div>
+      </div>
+      <div class="val-item fade" data-delay="0">
+        <div class="val-left">
+          <span class="val-en">Growth Design</span>
+        </div>
+        <div class="val-right">
+          <h3>成長は、偶然じゃない。</h3>
+          <p>バラバラに動いていたら、バラバラな結果しか出ない。広告・SNS・LP・AI——それぞれを連携させて、認知から成約まで一本の流れにする。そこを設計するのが私たちの仕事だと思っている。</p>
+        </div>
+      </div>
+      <div class="val-item fade" data-delay="0">
+        <div class="val-left">
+          <span class="val-en">Real Impact</span>
+        </div>
+        <div class="val-right">
+          <h3>数字で、評価してほしい。</h3>
+          <p>きれいな資料を作ることより、問い合わせが増えたかどうかの方が大事だと思っている。成約率、集客数、現場の工数削減。見た目じゃなくて、そっちで評価してほしい。</p>
+        </div>
+      </div>
+      <div class="val-item fade" data-delay="0">
+        <div class="val-left">
+          <span class="val-en">Logical &amp; Creative</span>
+        </div>
+        <div class="val-right">
+          <h3>感覚と数字、どちらも捨てない。</h3>
+          <p>分析だけでは人は動かない。世界観だけでは続かない。データを読みながらコピーを書いて、数字を見ながらデザインする。この行き来を自然にやれることが、自分たちの強みだと思っている。</p>
+        </div>
+      </div>
+      <div class="val-item fade" data-delay="0">
+        <div class="val-left">
+          <span class="val-en">Practical AI</span>
+        </div>
+        <div class="val-right">
+          <h3>使いこなせる側でいる。</h3>
+          <p>AIは「入れること」が目的じゃない。自分たちが実際の業務で使い込んで、本当に役立てる形で初めて提供できる。変化に乗り遅れない組織でいるために、常に自分たちから試している。</p>
+        </div>
+      </div>
+      <div class="val-item fade" data-delay="0">
+        <div class="val-left">
+          <span class="val-en">Honest Partner</span>
+        </div>
+        <div class="val-right">
+          <h3>いらないものは、売らない。</h3>
+          <p>必要じゃないものを勧めたくないし、できないことをできるとは言いたくない。それより長く付き合えるほうが、結果的に互いにとっていいと思っている。正直でいることを、ちゃんと選んでいく。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div><!-- /.philo-wrap -->
+
+<!-- ============ お問い合わせ案内 ============ -->
+<section class="contact-guide">
+  <div class="container fade">
+    <span class="sec-label">Contact</span>
+    <h2>お問い合わせ</h2>
+    <p>Bloom Axisへのご相談・ご質問は、お問い合わせページよりご連絡ください。</p>
+    <div class="cta-actions">
+      <a href="https://lin.ee/6ksls3r" target="_blank" rel="noopener" class="line-btn"><svg width="16" height="16" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><rect width="40" height="40" rx="10" fill="#fff" fill-opacity="0.18"/><path d="M33 18.6c0-6.07-6.08-11-13.5-11S6 12.53 6 18.6c0 5.44 4.83 9.99 11.34 10.86.44.1 1.04.3 1.19.68.14.35.09.9.04 1.25l-.19 1.15c-.06.35-.27 1.37 1.2.75s7.93-4.67 10.82-7.99C32.1 23.18 33 21 33 18.6z" fill="white"/></svg>LINEで相談する</a>
+      <a href="contact.html" class="link-arrow">お問い合わせページへ →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="recruit.html">採用情報</a>
+          <a href="partnership.html">パートナーシップ</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        const base = parseInt(entry.target.dataset.delay ?? '0', 10);
+        const bonus = isNaN(base) ? i * 60 : base;
+        setTimeout(() => entry.target.classList.add('in'), bonus);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -48px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script>
+/* 背景動画の自動再生がブロックされた場合は動画を隠し、背景画像に退避（iOSの再生ボタン対策） */
+(function(){
+  var v = document.querySelector('.philo-bg-video');
+  if (!v) return;
+  function tryPlay(){
+    var p = v.play();
+    if (p && p.catch) { p.then(function(){ v.style.display=''; }).catch(function(){ v.style.display='none'; }); }
+  }
+  v.addEventListener('loadeddata', tryPlay);
+  document.addEventListener('touchend', tryPlay, {passive:true});
+  tryPlay();
+})();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>

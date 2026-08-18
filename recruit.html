@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>採用情報 | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社の採用情報。SNS・広告運用、Webデザイン、営業・コンサル、AI活用の各分野で業務委託・副業パートナーを募集中です。">
+  <meta property="og:title" content="採用情報 | Bloom Axis合同会社">
+  <meta property="og:description" content="一緒に働きませんか。Bloom Axisでは業務委託・副業パートナーを募集しています。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/recruit.html">
+  <link rel="canonical" href="https://bloomaxis.jp/recruit.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ 採用情報ページ固有スタイル ============ */
+
+    /* オープニングメッセージ */
+    .recruit-intro { background: var(--white); }
+    .recruit-intro-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .recruit-intro-grid { grid-template-columns: 1fr; gap: 24px; }
+      .recruit-photo { aspect-ratio: 21 / 9; }
+      .recruit-photo img { height: 100%; object-fit: cover; }
+      .recruit-intro-body br { display: none; }
+      .jobs br, .apply-sec br { display: none; }
+    }
+    .recruit-photo {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .recruit-photo img { width: 100%; display: block; }
+    .recruit-intro-body {
+      max-width: 740px;
+    }
+    .recruit-intro-body p {
+      font-size: 15.5px;
+      color: var(--text-soft);
+      line-height: 2.4;
+      margin-bottom: 20px;
+    }
+    .recruit-intro-body p:last-child { margin-bottom: 0; }
+    .recruit-intro-body strong { color: var(--navy); font-weight: 700; }
+
+    /* 募集ポジション */
+    .jobs { background: var(--bg-soft); }
+    .job-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+    .job-item {
+      background: transparent;
+      padding: 48px 4px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      column-gap: 56px;
+      align-items: start;
+    }
+    .job-left {}
+    .job-en {
+      display: block;
+      font-family: var(--font-en);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 8px;
+    }
+    .job-item h3 {
+      font-size: clamp(17px, 2vw, 21px);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-bottom: 16px;
+      word-break: keep-all;
+    }
+    .job-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 10px;
+    }
+    .job-tag {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-soft);
+      letter-spacing: 0.03em;
+    }
+    .job-tag:not(:last-child)::after {
+      content: '/';
+      margin-left: 10px;
+      color: var(--line);
+    }
+    .job-right {}
+    .job-desc {
+      font-size: 14.5px;
+      color: var(--text-soft);
+      line-height: 2.1;
+      margin-bottom: 24px;
+    }
+    .job-req-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      opacity: 0.5;
+    }
+    .job-req {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .job-req li {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.7;
+      padding-left: 18px;
+      position: relative;
+    }
+    .job-req li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--pink);
+      font-size: 12px;
+    }
+
+/* 応募ステップ */
+    .apply-sec { background: var(--bg-soft); }
+    .apply-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 680px;
+      margin-top: 8px;
+    }
+    .apply-step {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      column-gap: 20px;
+      align-items: start;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .apply-step:last-child { border-bottom: none; }
+    .step-num {
+      font-family: var(--font-en);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--pink);
+      padding-top: 3px;
+    }
+    .step-body h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .step-body p {
+      font-size: 13.5px;
+      color: var(--text-soft);
+      line-height: 1.85;
+    }
+    .apply-note {
+      margin-top: 36px;
+      max-width: 680px;
+      font-size: 13px;
+      color: var(--text-soft);
+      line-height: 1.9;
+      border-left: 2px solid var(--pink);
+      padding-left: 18px;
+    }
+    .apply-cta {
+      margin-top: 40px;
+    }
+    .apply-cta .btn-primary {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 14px 36px;
+      border-radius: 6px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .apply-cta .btn-primary:hover {
+      background: #1a2e5a;
+      transform: translateY(-2px);
+    }
+
+    /* レスポンシブ */
+    @media (max-width: 860px) {
+      .job-item {
+        grid-template-columns: 1fr;
+        padding: 28px 0;
+        gap: 18px;
+      }
+      .job-tags { margin-bottom: 4px; }
+      .work-grid { grid-template-columns: 1fr; gap: 16px; }
+      .partner-grid { grid-template-columns: 1fr; gap: 16px; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "不動産営業（表参道駅徒歩5分・正社員・月給25万円〜＋インセンティブ）",
+    "description": "<p>投資用不動産（一棟アパート・マンション）の営業をお任せします。お問い合わせや資料請求など、反響のあったお客様への架電でアポイントを取り、ヒアリング・物件のご提案・ご案内・商談・ローン相談・契約サポート・アフターフォローまで一気通貫で担当します。</p><p>月給25万円〜に加え、仲介手数料の最大35％をインセンティブとして支給します。社会保険完備・試用期間3か月（待遇に変動なし）。扱うのは数千万円〜4億円程度の一棟収益不動産で、エリアは東京・神奈川・埼玉・千葉が中心です。勤務時間は10:00〜19:00（実働8時間）、完全週休2日制（水曜＋他1日）・年間休日115日です。</p><p>未経験の方は先輩の商談に同行しながら実践で覚えられます。契約書の作成や重要事項説明は宅地建物取引士の有資格者が担当するため、宅建免許は不要です。</p>",
+    "datePosted": "2026-08-12",
+    "validThrough": "2026-11-30T23:59:00+09:00",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Bloom Axis合同会社",
+      "sameAs": "https://bloomaxis.jp"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "南青山5-4-35 たつむら青山811",
+        "addressLocality": "港区",
+        "addressRegion": "東京都",
+        "postalCode": "107-0062",
+        "addressCountry": "JP"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "JPY",
+      "value": { "@type": "QuantitativeValue", "value": 250000, "unitText": "MONTH" }
+    },
+    "directApply": true
+  }
+  </script>
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html">事業内容</a>
+      <a href="philosophy.html">企業理念</a>
+      <a href="about.html">会社概要</a>
+      <a href="recruit.html" class="active">採用情報</a>
+      <a href="partnership.html">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ページヒーロー ============ -->
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">Join Us</span>
+    <h1>採用情報</h1>
+    <p class="lead">業務委託・副業で一緒に動いてくれるパートナーを探しています。</p>
+  </div>
+</div>
+
+<!-- ============ 一緒に働く人へ ============ -->
+<section class="recruit-intro" id="message">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Message</span>
+      <h2 class="sec-title">一緒に働く人へ</h2>
+    </div>
+    <div class="recruit-intro-grid">
+    <div class="recruit-intro-body fade">
+      <p>正直に言うと、まだ小さい会社です。<br>代表ひとりで動いてきた部分が多く、整っていないところもあります。</p>
+      <p>でも、だからこそ、<strong>関わる人の裁量が大きく、影響も大きい。</strong><br>自分の判断で動いて、その結果が直接クライアントに届く。<br>そういう仕事が好きな人には、向いていると思います。</p>
+      <p>「指示をもらって動く」よりも「自分で考えて動く」が得意な人、ぜひ話しましょう。<br>経験・実績を見せてもらえれば、あとは話しながら決めていきたいと思っています。</p>
+    </div>
+    <div class="recruit-photo fade">
+      <img src="images/recruit.jpg" alt="明るいオフィスでノートパソコンに向かって働く様子" loading="lazy">
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 募集ポジション ============ -->
+<section class="jobs" id="positions">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Positions</span>
+      <h2 class="sec-title">募集ポジション</h2>
+    </div>
+
+    <div class="job-list">
+
+      <!-- 不動産営業 -->
+      <div class="job-item fade">
+        <div class="job-left">
+          <span class="job-en">Real Estate Sales</span>
+          <h3>不動産営業（表参道・投資用反響営業）</h3>
+          <div class="job-tags">
+            <span class="job-tag">正社員</span>
+            <span class="job-tag">月25万円〜＋インセンティブ</span>
+            <span class="job-tag">未経験歓迎</span>
+          </div>
+        </div>
+        <div class="job-right">
+          <p class="job-desc">表参道駅徒歩5分のオフィスを拠点にした、投資用不動産（一棟アパート・マンション）の反響営業です。お問い合わせをいただいたお客様への架電でアポイントを取り、ご提案から契約サポートまで一気通貫で担当します。<br>月給25万円〜＋インセンティブ（仲介手数料の最大35％を還元）。社会保険完備。扱う物件は数千万円〜4億円・1都3県中心。契約・重要事項説明は宅建有資格者が担当するため、宅建免許は不要です。<br>勤務時間は10:00〜19:00（実働8時間・休憩60分）、完全週休2日制（水曜＋他1日）です。</p>
+          <p class="job-req-title">求める人物像</p>
+          <ul class="job-req">
+            <li>とにかく稼ぎたい方、同年代より早く成長したい方</li>
+            <li>電話でのアポイント獲得を粘り強く続けられる方</li>
+            <li>営業経験のある方歓迎（業界不問・不動産未経験OK）</li>
+            <li>お客様と誠実に向き合える方</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- SNS・広告運用 -->
+      <div class="job-item fade">
+        <div class="job-left">
+          <span class="job-en">Ads &amp; Social</span>
+          <h3>SNS・広告運用</h3>
+          <div class="job-tags">
+            <span class="job-tag">業務委託</span>
+            <span class="job-tag">副業OK</span>
+            <span class="job-tag">リモート</span>
+          </div>
+        </div>
+        <div class="job-right">
+          <p class="job-desc">Meta広告・Google広告の運用、またはInstagram・X等のSNSアカウント運用を担当していただきます。<br>数字を見ながらコンテンツや配信設計を改善できる人を求めています。</p>
+          <p class="job-req-title">求める人物像</p>
+          <ul class="job-req">
+            <li>Meta広告またはGoogle広告の実運用経験（期間・実績を教えてください）</li>
+            <li>SNSの投稿設計・分析・改善を自走できる</li>
+            <li>数字を根拠に「なぜこの施策か」を説明できる</li>
+            <li>バナー素材の軽微な修正・制作ができると尚可</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Webデザイン・制作 -->
+      <div class="job-item fade">
+        <div class="job-left">
+          <span class="job-en">Design &amp; Web</span>
+          <h3>Webデザイン・制作</h3>
+          <div class="job-tags">
+            <span class="job-tag">業務委託</span>
+            <span class="job-tag">副業OK</span>
+            <span class="job-tag">リモート</span>
+          </div>
+        </div>
+        <div class="job-right">
+          <p class="job-desc">LP・コーポレートサイトのデザインおよびコーディングを担当していただきます。<br>「見た目がいい」だけでなく、目的・ターゲットから逆算したデザインができる人を求めています。</p>
+          <p class="job-req-title">求める人物像</p>
+          <ul class="job-req">
+            <li>LPまたはコーポレートサイトの制作実績（ポートフォリオURL歓迎）</li>
+            <li>Figma等のデザインツールを使った設計ができる</li>
+            <li>HTML/CSSによるコーディングが可能</li>
+            <li>「なぜこのデザインか」を言語化して説明できる</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 営業・コンサル -->
+      <div class="job-item fade">
+        <div class="job-left">
+          <span class="job-en">Sales &amp; Consulting</span>
+          <h3>営業・コンサルティング</h3>
+          <div class="job-tags">
+            <span class="job-tag">業務委託</span>
+            <span class="job-tag">副業OK</span>
+            <span class="job-tag">成果報酬相談</span>
+          </div>
+        </div>
+        <div class="job-right">
+          <p class="job-desc">中小企業・個人事業主へのマーケティング支援提案と、既存クライアントのコンサルティング対応を担当していただきます。<br>売ることよりも、課題を整理して正直に提案することを大切にしています。</p>
+          <p class="job-req-title">求める人物像</p>
+          <ul class="job-req">
+            <li>BtoB営業またはコンサルティングの実務経験</li>
+            <li>マーケティング・広告・Webの基礎知識がある</li>
+            <li>いらないものは売らない、という考え方に共感できる</li>
+            <li>長期的な関係構築を好む</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- AI・エンジニア -->
+      <div class="job-item fade">
+        <div class="job-left">
+          <span class="job-en">AI &amp; Engineering</span>
+          <h3>AI活用・エンジニア</h3>
+          <div class="job-tags">
+            <span class="job-tag">業務委託</span>
+            <span class="job-tag">副業OK</span>
+            <span class="job-tag">リモート</span>
+          </div>
+        </div>
+        <div class="job-right">
+          <p class="job-desc">業務自動化・AI活用支援の設計と実装を担当していただきます。<br>大規模な開発よりも、クライアントの現場業務をシンプルに楽にする仕組みづくりが得意な人を求めています。</p>
+          <p class="job-req-title">求める人物像</p>
+          <ul class="job-req">
+            <li>Make / Zapier / Google Apps Script（GAS）などの実務活用経験</li>
+            <li>ChatGPT・Claude等の生成AIをAPIまたは実務で活用できる</li>
+            <li>「ツールを組み合わせて業務を楽にする」のが好き</li>
+            <li>非エンジニアのクライアントに分かりやすく説明できる</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 応募について ============ -->
+<section class="apply-sec" id="apply">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">How to Apply</span>
+      <h2 class="sec-title">応募方法</h2>
+    </div>
+
+    <div class="apply-steps fade">
+      <div class="apply-step">
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h3>お問い合わせフォームから連絡</h3>
+          <p>お問い合わせページの「お問い合わせ種別」から<br>「採用・パートナー希望」を選択してください。</p>
+        </div>
+      </div>
+      <div class="apply-step">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h3>希望職種と自己紹介を記載</h3>
+          <p>希望ポジション・簡単な経歴・これまでの実績<br>（URLや資料があれば添えて）をメッセージ欄に書いてください。</p>
+        </div>
+      </div>
+      <div class="apply-step">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h3>担当からご連絡</h3>
+          <p>1週間以内に代表からご連絡します。<br>まずはオンラインで話しましょう。</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="apply-note fade">※ 現時点では特定のポジションに絞った採用ではなく、「この人と一緒に動きたい」と思えるかどうかを大切にしています。<br>「どのポジションか分からない」という方でも、まずご連絡ください。</p>
+
+    <div class="apply-cta fade">
+      <a href="contact.html" class="btn-primary">お問い合わせフォームへ →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="recruit.html">採用情報</a>
+          <a href="partnership.html">パートナーシップ</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>

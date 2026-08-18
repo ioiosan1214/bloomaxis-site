@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社へのお問い合わせページ。サービスに関するご相談・ご質問は、こちらのフォームよりご連絡ください。">
+  <meta property="og:title" content="お問い合わせ | Bloom Axis合同会社">
+  <meta property="og:description" content="サービスに関するご相談・ご質問はこちらから。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/contact.html">
+  <link rel="canonical" href="https://bloomaxis.jp/contact.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ お問い合わせページ固有スタイル ============ */
+    .contact-sec { background: var(--white); padding: 96px 0 110px; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .contact-side { position: sticky; top: calc(var(--header-h) + 60px); }
+    .contact-side h2 {
+      font-size: clamp(24px, 2.8vw, 32px);
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+    .contact-side .lead { font-size: 14.5px; color: var(--text-soft); line-height: 2.1; margin-bottom: 40px; }
+
+    .contact-meta { display: flex; flex-direction: column; gap: 20px; margin-bottom: 40px; }
+    .cmeta-label {
+      font-family: var(--font-en);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+      margin-bottom: 2px;
+    }
+    .cmeta-val { font-size: 15.5px; font-weight: 700; color: var(--navy); word-break: break-all; }
+
+    .contact-welcome {
+      background: var(--blush);
+      border-left: 3px solid var(--pink);
+      border-radius: 0 6px 6px 0;
+      padding: 22px 26px;
+    }
+    .contact-welcome h4 { font-size: 13.5px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .contact-welcome li {
+      font-size: 13px;
+      color: var(--text-soft);
+      line-height: 2;
+      padding-left: 16px;
+      position: relative;
+    }
+    .contact-welcome li::before { content: '·'; position: absolute; left: 2px; color: var(--pink-deep); font-weight: 900; }
+
+    /* フォーム */
+    .contact-form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 48px;
+      box-shadow: var(--shadow-md);
+    }
+    .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+    .form-group { margin-bottom: 26px; }
+    .form-group label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 9px;
+    }
+    .req-badge, .opt-badge {
+      font-size: 10px;
+      font-weight: 700;
+      border-radius: 3px;
+      padding: 1px 8px;
+      line-height: 1.7;
+    }
+    .req-badge { background: var(--pink); color: var(--white); }
+    .opt-badge { background: var(--lgray); color: var(--text-faint); }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #D8DBE0;
+      border-radius: var(--radius);
+      background: #FBFBFC;
+      font-family: var(--font-base);
+      font-size: 14.5px;
+      color: var(--text);
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: #B6BBC4; }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      background: var(--white);
+      border-color: var(--pink);
+      box-shadow: 0 0 0 4px rgba(242,139,167,0.14);
+    }
+    .form-group textarea { min-height: 170px; resize: vertical; line-height: 1.9; }
+    .form-group select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230D1B3D' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 18px center;
+      padding-right: 44px;
+      cursor: pointer;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      padding: 18px;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      border-radius: var(--radius);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      transition: all 0.3s var(--ease);
+    }
+    .form-submit-btn:hover:not(:disabled) {
+      background: var(--navy-soft);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .form-submit-btn:disabled { opacity: 0.6; cursor: wait; }
+    .form-privacy { font-size: 12px; color: var(--text-faint); text-align: center; margin-top: 14px; line-height: 1.9; }
+
+    /* 送信完了 */
+    .form-success { display: none; text-align: center; padding: 72px 24px; }
+    .form-success.show { display: block; animation: fadeUp 0.6s var(--ease); }
+    .success-icon {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: var(--pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      box-shadow: 0 0 0 10px var(--pink-tint);
+    }
+    .form-success h3 { font-size: 21px; font-weight: 900; color: var(--navy); margin-bottom: 12px; }
+    .form-success p { font-size: 14.5px; color: var(--text-soft); line-height: 2.1; }
+
+    /* LINE CTA */
+    .line-cta {
+      background: #f0faf2;
+      border: 1px solid #b7e4c2;
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+    }
+    .line-cta-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #1a6b36;
+      margin-bottom: 14px;
+    }
+    .line-btn {
+      display: block;
+      background: #06C755;
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-align: center;
+      padding: 13px 20px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+      transition: opacity 0.2s;
+      margin-bottom: 10px;
+    }
+    .line-btn:hover { opacity: 0.85; }
+    .line-note { font-size: 11.5px; color: #5a8c68; line-height: 1.7; }
+
+    /* レスポンシブ（お問い合わせページ固有） */
+    @media (max-width: 1080px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 56px; }
+      .contact-side { position: static; }
+    }
+    @media (max-width: 860px) {
+      .contact-sec { padding: 64px 0 80px; }
+      .contact-form-card { padding: 30px 22px; }
+      .form-2col { grid-template-columns: 1fr; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html">事業内容</a>
+      <a href="philosophy.html">企業理念</a>
+      <a href="about.html">会社概要</a>
+      <a href="recruit.html">採用情報</a>
+      <a href="partnership.html">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact active">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ページヒーロー ============ -->
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">Contact</span>
+    <h1>お問い合わせ</h1>
+    <p class="lead">サービスに関するご相談・ご質問は、下記のフォームよりご連絡ください。</p>
+  </div>
+</div>
+
+<!-- ============ お問い合わせ ============ -->
+<section class="contact-sec">
+  <div class="container contact-grid">
+
+    <!-- 左: メッセージ・連絡先 -->
+    <div class="contact-side fade">
+      <h2>ご相談・ご質問は<br>お気軽にどうぞ。</h2>
+      <p class="lead">料金のこと、進め方のこと、そもそも何から始めるべきかということ。検討段階のご相談も歓迎です。内容を確認のうえ、担当者よりご返信いたします。</p>
+
+      <div class="contact-meta">
+        <div>
+          <div class="cmeta-label">Email</div>
+          <div class="cmeta-val">info.bloomaxis@gmail.com</div>
+        </div>
+        <div>
+          <div class="cmeta-label">Response</div>
+          <div class="cmeta-val">1〜2営業日以内にご返信</div>
+        </div>
+        <div>
+          <div class="cmeta-label">Initial Consultation</div>
+          <div class="cmeta-val">初回のご相談は無料です</div>
+        </div>
+      </div>
+
+      <!-- LINE 登録 -->
+      <div class="line-cta">
+        <div class="line-cta-label">
+          <svg width="18" height="18" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><rect width="40" height="40" rx="10" fill="#06C755"/><path d="M33 18.6c0-6.07-6.08-11-13.5-11S6 12.53 6 18.6c0 5.44 4.83 9.99 11.34 10.86.44.1 1.04.3 1.19.68.14.35.09.9.04 1.25l-.19 1.15c-.06.35-.27 1.37 1.2.75s7.93-4.67 10.82-7.99C32.1 23.18 33 21 33 18.6z" fill="white"/></svg>
+          <span>LINEでも受け付けています</span>
+        </div>
+        <a href="https://lin.ee/6ksls3r" target="_blank" rel="noopener" class="line-btn">
+          LINE公式アカウントを友だち追加
+        </a>
+        <p class="line-note">LINEからも気軽にご相談いただけます。</p>
+      </div>
+
+      <div class="contact-welcome">
+        <h4>このようなご相談も承っています</h4>
+        <ul>
+          <li>何から始めればよいか分からない</li>
+          <li>おおよその予算感を知りたい</li>
+          <li>他社と比較検討している</li>
+          <li>自社に合うサービスか判断したい</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 右: フォーム -->
+    <div class="fade">
+      <div class="contact-form-card">
+        <form id="contactForm" action="https://formsubmit.co/info.bloomaxis@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="【Bloom Axis】WEBサイトからお問い合わせがありました">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_autoresponse" value="この度はBloom Axis合同会社にお問い合わせいただき、誠にありがとうございます。内容を確認のうえ、担当者より2営業日以内にご返信いたします。">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-2col">
+            <div class="form-group">
+              <label for="f-name">お名前<span class="req-badge">必須</span></label>
+              <input type="text" id="f-name" name="name" placeholder="山田 太郎" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="f-company">会社名・屋号<span class="opt-badge">任意</span></label>
+              <input type="text" id="f-company" name="company" placeholder="株式会社〇〇" autocomplete="organization">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="f-email">メールアドレス<span class="req-badge">必須</span></label>
+            <input type="email" id="f-email" name="email" placeholder="example@email.com" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label for="f-service">ご興味のあるサービス<span class="opt-badge">任意</span></label>
+            <select id="f-service" name="service">
+              <option value="">選択してください</option>
+              <option>広告コンサルティング（広告運用・SNS・Web制作・AI活用）</option>
+              <option>補助金申請支援</option>
+              <option>不動産</option>
+              <option>再生可能エネルギー</option>
+              <option>その他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="f-budget">おおよそのご予算<span class="opt-badge">任意</span></label>
+            <select id="f-budget" name="budget">
+              <option value="">選択してください</option>
+              <option>〜10万円</option>
+              <option>10〜30万円</option>
+              <option>30〜100万円</option>
+              <option>100万円以上</option>
+              <option>未定・相談して決めたい</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="f-message">ご相談内容<span class="req-badge">必須</span></label>
+            <textarea id="f-message" name="message" placeholder="現状の課題、ご検討中の内容、ご質問などをご記入ください。" required></textarea>
+          </div>
+
+          <button type="submit" class="form-submit-btn" id="submitBtn">送信する</button>
+          <p class="form-privacy">ご入力いただいた情報は、お問い合わせ対応の目的にのみ使用します。</p>
+        </form>
+
+        <!-- 送信完了メッセージ -->
+        <div class="form-success" id="formSuccess" role="status">
+          <div class="success-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>送信が完了しました</h3>
+          <p>お問い合わせありがとうございます。<br>内容を確認のうえ、1〜2営業日以内にご連絡いたします。</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="recruit.html">採用情報</a>
+          <a href="partnership.html">パートナーシップ</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── ヘッダー: スクロールでshadow付与 ──
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // ── モバイルメニュー ──
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // ── スクロールフェードイン（IntersectionObserver） ──
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  // ── お問い合わせフォーム（FormSubmit経由で送信） ──
+  const form = document.getElementById('contactForm');
+  const successBox = document.getElementById('formSuccess');
+  const submitBtn = document.getElementById('submitBtn');
+
+  function showSuccess() {
+    form.style.display = 'none';
+    successBox.classList.add('show');
+    successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = '送信中...';
+
+    try {
+      const payload = Object.fromEntries(new FormData(form).entries());
+      delete payload._honey;
+      const res = await fetch('https://formsubmit.co/ajax/info.bloomaxis@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || (data.success !== 'true' && data.success !== true)) {
+        throw new Error('送信エラー: ' + res.status);
+      }
+      showSuccess();
+    } catch (err) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = '送信する';
+      alert('送信に失敗しました。\nお手数ですが info.bloomaxis@gmail.com へ直接ご連絡ください。');
+    }
+  });
+
+  // ── カスタムカーソル ──
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => {
+      mx=e.clientX; my=e.clientY;
+      dot.style.left=mx+'px'; dot.style.top=my+'px';
+    });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3;
+      ring.style.left=rx+'px'; ring.style.top=ry+'px';
+      requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>

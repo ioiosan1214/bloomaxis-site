@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>会社概要 | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社の会社概要。企業理念「可能性に、成長の軸を。」のもと、広告コンサル・補助金申請・不動産・再エネの4つの事業を通じて成長を支援しています。">
+  <meta property="og:title" content="会社概要 | Bloom Axis合同会社">
+  <meta property="og:description" content="可能性に、成長の軸を。Bloom Axis合同会社の企業理念・行動指針・会社情報。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/about.html">
+  <link rel="canonical" href="https://bloomaxis.jp/about.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ 会社概要ページ固有スタイル ============ */
+
+    /* 代表メッセージ */
+    .ceo-msg { background: var(--white); border-top: 1px solid var(--line); }
+    .ceo-msg-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.75fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .ceo-msg-body {
+      max-width: 720px;
+    }
+    .ceo-photo {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .ceo-photo img { width: 100%; display: block; }
+    .ceo-msg-body p {
+      font-size: 15px;
+      color: var(--text-soft);
+      line-height: 2.3;
+      margin-bottom: 22px;
+    }
+    .ceo-sig {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+    .ceo-role {
+      font-size: 12px;
+      color: var(--text-faint);
+      letter-spacing: 0.06em;
+    }
+    .ceo-name {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+    }
+    @media (max-width: 860px) {
+      .ceo-msg { padding: 52px 0 !important; }
+      .ceo-msg-grid { grid-template-columns: 1fr; gap: 24px; }
+      .ceo-msg-body p { font-size: 14px; }
+      /* スマホは縦長写真を横長バナーにトリミング */
+      .ceo-photo { aspect-ratio: 16 / 9; }
+      .ceo-photo img { height: 100%; object-fit: cover; }
+    }
+
+    /* なぜBloom Axisか（強み） */
+    .why-us { background: var(--bg-soft); border-top: 1px solid var(--line); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .why-text p { font-size: 15px; color: var(--text-soft); line-height: 2.2; margin-bottom: 20px; }
+    .why-text p strong { color: var(--navy); font-weight: 700; }
+
+    .strength-list { display: flex; flex-direction: column; gap: 12px; }
+    .strength-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 24px 26px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .strength-item:hover { border-color: var(--pink); box-shadow: var(--shadow-sm); }
+.strength-item h3 { font-size: 15.5px; font-weight: 700; color: var(--navy); margin-bottom: 5px; line-height: 1.6; }
+    .strength-item p { font-size: 13px; color: var(--text-soft); line-height: 1.95; }
+
+    /* 会社情報テーブル */
+    .company { background: var(--white); border-top: 1px solid var(--line); }
+    .company-table {
+      max-width: 840px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .company-row {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      border-bottom: 1px solid var(--line);
+    }
+    .company-row:last-child { border-bottom: none; }
+    .company-th {
+      background: var(--bg-soft);
+      padding: 20px 30px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-soft);
+      letter-spacing: 0.06em;
+      display: flex;
+      align-items: center;
+    }
+    .company-td { padding: 20px 30px; font-size: 14.5px; color: var(--text); line-height: 1.9; }
+    .company-td a { color: var(--pink-deep); }
+    .company-td a:hover { text-decoration: underline; }
+
+    /* Values（行動指針） */
+    .values-block {
+      background: var(--navy);
+      padding: 120px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .values-block::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242,139,167,0.07) 0%, transparent 60%);
+    }
+    .values-block .sec-label { color: var(--pink); }
+    .values-block .sec-title { color: var(--white); margin-bottom: 56px; }
+    .val-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .val-item {
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(242,139,167,0.12);
+      border-radius: 12px;
+      padding: 40px 32px;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.35s, border-color 0.35s, transform 0.35s var(--ease), box-shadow 0.35s;
+    }
+    .val-item:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(242,139,167,0.3);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    .val-item::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 0; height: 2px;
+      background: linear-gradient(90deg, var(--pink), var(--sakura));
+      transition: width 0.5s var(--ease);
+    }
+    .val-item:hover::before { width: 100%; }
+    .val-no {
+      display: none;
+    }
+    .val-en {
+      font-family: var(--font-en);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--pink);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .val-item h3 {
+      font-family: 'Shippori Mincho', 'Noto Serif JP', serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+    .val-item p { font-size: 13px; color: rgba(255,255,255,0.38); line-height: 2.0; }
+
+    /* レスポンシブ（会社概要ページ固有） */
+    @media (max-width: 1080px) {
+      .why-grid { grid-template-columns: 1fr; gap: 36px; }
+      .val-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .philosophy { padding: 56px 0; }
+      .philosophy-slogan { font-size: clamp(24px, 7vw, 40px); margin-bottom: 28px; }
+      .philosophy-desc { font-size: 13.5px; margin-bottom: 32px; }
+      .mvv-grid { grid-template-columns: 1fr; gap: 20px; }
+      .mvv-card { padding: 4px 0 4px 20px; }
+      .mvv-card p { font-size: 14px; }
+      .val-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .val-item { padding: 28px 20px; }
+      .val-item p { display: none; }
+      .values-block { padding: 52px 0; }
+      .why-us { padding: 52px 0 !important; }
+      .why-grid { gap: 24px; }
+      .strength-item { padding: 18px 20px; }
+      .company { padding: 52px 0 !important; }
+      .company-row { grid-template-columns: 1fr; }
+      .company-th { padding: 12px 20px 2px; background: none; font-size: 11px; color: var(--pink-deep); }
+      .company-td { padding: 0 20px 12px; font-size: 13.5px; }
+    }
+    @media (max-width: 480px) {
+      .val-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html">事業内容</a>
+      <a href="philosophy.html">企業理念</a>
+      <a href="about.html" class="active">会社概要</a>
+      <a href="recruit.html">採用情報</a>
+      <a href="partnership.html">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ページヒーロー ============ -->
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">About Us</span>
+    <h1>会社概要</h1>
+    <p class="lead">Bloom Axis合同会社の強みと会社情報をご紹介します。</p>
+  </div>
+</div>
+
+<!-- ============ 代表メッセージ ============ -->
+<section class="ceo-msg" id="message">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Message</span>
+      <h2 class="sec-title">代表メッセージ</h2>
+    </div>
+    <div class="ceo-msg-grid">
+    <div class="ceo-msg-body fade">
+      <p>Bloom Axisをつくった理由は、シンプルです。</p>
+      <p>正しい仕組みさえあれば、もっとうまくいく事業がたくさんある——そう思っているから、です。</p>
+      <p>広告やSNSを「とりあえずやってみた」けど効果が出ない。何を改善すればいいかわからない。そういう声を、実際に多く聞いてきました。多くの場合、問題は手段の良し悪しではなく、戦略の欠如や、やっていることがバラバラでつながっていないことにあります。</p>
+      <p>Bloom Axisは、そこを整えることを仕事にしています。広告・SNS・Web・AI、それぞれを切り離して考えるのではなく、認知から成約まで一本の流れとして設計し、実行する。それが私たちのやり方です。</p>
+      <p>「一緒に考えてくれる人がいる」と感じてもらえる会社でいたいと思っています。</p>
+      <div class="ceo-sig">
+        <span class="ceo-role">代表</span>
+        <span class="ceo-name">大塚 祝桜</span>
+      </div>
+    </div>
+    <div class="ceo-photo fade">
+      <img src="images/ceo-room.jpg" alt="東京のオフィス街を望むワークスペース" loading="lazy">
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ なぜBloom Axisか ============ -->
+<section class="why-us" id="strength">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Why Bloom Axis</span>
+      <h2 class="sec-title">Bloom Axisの強み</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-text fade">
+        <p>マーケティング支援には、「戦略を提案して終わる」会社と、「言われたものをそのまま作る」会社が少なくありません。</p>
+        <p>Bloom Axisは、クライアントの課題を理解し、戦略を立て、実行し、数字を検証して改善する——<strong>その一連をひとつの窓口で担う</strong>ことを基本方針としています。</p>
+        <p>また、生成AIを分析・制作の工程に取り入れることで、品質を保ちながらコストと時間を圧縮し、<strong>中小企業や個人事業主の方でも続けやすい体制</strong>を整えています。</p>
+      </div>
+
+      <div class="strength-list">
+        <div class="strength-item fade">
+          <div>
+            <h3>戦略から実行まで、ワンストップ</h3>
+            <p>広告・SNS・Web・AIを横断して設計するため、施策がばらばらにならず、一つの流れとして機能します。</p>
+          </div>
+        </div>
+        <div class="strength-item fade">
+          <div>
+            <h3>AI活用による効率的な体制</h3>
+            <p>分析・制作の工程を生成AIで効率化し、戦略と改善という「人にしかできない仕事」に時間を投資します。</p>
+          </div>
+        </div>
+        <div class="strength-item fade">
+          <div>
+            <h3>必要な項目だけ選べる料金設計</h3>
+            <p>サービスは項目単位でご依頼いただけます。小さく始めて、必要に応じて広げることができます。</p>
+          </div>
+        </div>
+        <div class="strength-item fade">
+          <div>
+            <h3>数字で共有する、正直な運営</h3>
+            <p>成果は月次レポートで可視化します。うまくいかない時も包み隠さず共有し、次の打ち手を一緒に考えます。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 会社情報 ============ -->
+<section class="company" id="company">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Company</span>
+      <h2 class="sec-title">会社情報</h2>
+    </div>
+
+    <div class="company-table fade">
+      <div class="company-row">
+        <div class="company-th">会社名</div>
+        <div class="company-td">Bloom Axis合同会社（Bloom Axis LLC）</div>
+      </div>
+      <div class="company-row">
+        <div class="company-th">代表者</div>
+        <div class="company-td">大塚祝桜</div>
+      </div>
+      <div class="company-row">
+        <div class="company-th">設立</div>
+        <div class="company-td">2026年7月28日</div>
+      </div>
+      <div class="company-row">
+        <div class="company-th">所在地</div>
+        <div class="company-td">〒107-0062 東京都港区南青山3丁目1番36号 青山丸竹ビル6F</div>
+      </div>
+      <div class="company-row">
+        <div class="company-th">事業内容</div>
+        <div class="company-td">広告コンサルティング（広告運用・SNS・Web制作・AI活用）・補助金申請支援・不動産・再生可能エネルギー</div>
+      </div>
+      <div class="company-row">
+        <div class="company-th">メールアドレス</div>
+        <div class="company-td"><a href="mailto:info.bloomaxis@gmail.com">info.bloomaxis@gmail.com</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ お問い合わせ案内 ============ -->
+<section class="contact-guide">
+  <div class="container fade">
+    <span class="sec-label">Contact</span>
+    <h2>お問い合わせ</h2>
+    <p>Bloom Axisへのご相談・ご質問は、お問い合わせページよりご連絡ください。</p>
+    <div class="cta-actions">
+      <a href="https://lin.ee/6ksls3r" target="_blank" rel="noopener" class="line-btn"><svg width="16" height="16" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><rect width="40" height="40" rx="10" fill="#fff" fill-opacity="0.18"/><path d="M33 18.6c0-6.07-6.08-11-13.5-11S6 12.53 6 18.6c0 5.44 4.83 9.99 11.34 10.86.44.1 1.04.3 1.19.68.14.35.09.9.04 1.25l-.19 1.15c-.06.35-.27 1.37 1.2.75s7.93-4.67 10.82-7.99C32.1 23.18 33 21 33 18.6z" fill="white"/></svg>LINEで相談する</a>
+      <a href="contact.html" class="link-arrow">お問い合わせページへ →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="recruit.html">採用情報</a>
+          <a href="partnership.html">パートナーシップ</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── ヘッダー: スクロールでshadow付与 ──
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // ── モバイルメニュー ──
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // ── スクロールフェードイン（IntersectionObserver） ──
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  // ── カスタムカーソル ──
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => {
+      mx=e.clientX; my=e.clientY;
+      dot.style.left=mx+'px'; dot.style.top=my+'px';
+    });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3;
+      ring.style.left=rx+'px'; ring.style.top=ry+'px';
+      requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>

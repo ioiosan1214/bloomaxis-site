@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>広告コンサルティング | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社の広告コンサルティング。広告運用・SNSマーケティング・Web制作・AI活用・戦略顧問を横断し、集客から成約までの導線を設計・実行します。">
+  <meta property="og:title" content="広告コンサルティング | Bloom Axis合同会社">
+  <meta property="og:description" content="集客から成約までの導線を、広告・SNS・Web・AIを横断して設計・実行します。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/service-marketing.html">
+  <link rel="canonical" href="https://bloomaxis.jp/service-marketing.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ 事業詳細ページ共通スタイル ============ */
+    .dtl-wrap { background: var(--bg-soft); padding: 64px 0 88px; }
+    .dtl-inner { max-width: 800px; margin: 0 auto; }
+    .dtl-intro { font-size: 14.5px; color: var(--text-soft); line-height: 2.3; margin-bottom: 52px; }
+
+    /* ヒーロー画像 */
+    .dtl-hero { margin: 0 0 44px; }
+    .dtl-hero img {
+      width: 100%;
+      aspect-ratio: 21 / 9;
+      object-fit: cover;
+      display: block;
+    }
+
+    .dtl-sec { padding: 40px 0; border-top: 1px solid var(--line); }
+    .dtl-label-row { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .dtl-label-line { display: block; width: 22px; height: 2px; background: var(--pink); flex-shrink: 0; }
+    .dtl-en {
+      font-family: var(--font-en);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+    }
+    .dtl-sec h2 {
+      font-size: clamp(18px, 2.2vw, 22px);
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+    .dtl-copy { font-size: 13.5px; color: var(--text-soft); line-height: 2.1; margin: 0 0 20px; }
+    .dtl-copy:last-child { margin-bottom: 0; }
+
+    .dtl-tags-label {
+      font-family: var(--font-en);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-bottom: 10px;
+    }
+    .dtl-tags { display: flex; flex-wrap: wrap; gap: 0; }
+    .dtl-tag { font-size: 12.5px; font-weight: 500; color: var(--navy); line-height: 1.9; }
+    .dtl-tag + .dtl-tag::before { content: '·'; margin: 0 9px; color: var(--pink); font-size: 14px; vertical-align: -1px; }
+    .dtl-note {
+      font-size: 11px;
+      color: var(--text-faint);
+      line-height: 1.9;
+      margin-top: 14px;
+      padding-left: 10px;
+      border-left: 1.5px solid var(--pink);
+    }
+
+    /* 進め方 */
+    .flow-item { display: flex; gap: 24px; padding: 18px 0; border-bottom: 1px dashed var(--line); }
+    .flow-item:last-child { border-bottom: none; }
+    .flow-name {
+      flex: 0 0 210px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      padding-left: 12px;
+      border-left: 2px solid var(--pink);
+      line-height: 1.7;
+    }
+    .flow-desc { font-size: 13px; color: var(--text-soft); line-height: 2; }
+
+    .dtl-back { margin-top: 56px; }
+
+    @media (max-width: 860px) {
+      .dtl-wrap { padding: 40px 0 60px; }
+      .dtl-intro { margin-bottom: 36px; }
+      .dtl-sec { padding: 28px 0; }
+      .flow-item { flex-direction: column; gap: 6px; }
+      .flow-name { flex: none; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html" class="active">事業内容</a>
+      <a href="philosophy.html">企業理念</a>
+      <a href="about.html">会社概要</a>
+      <a href="recruit.html">採用情報</a>
+      <a href="partnership.html">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ページヒーロー ============ -->
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">Marketing & Advertising</span>
+    <h1>広告コンサルティング</h1>
+    <p class="lead">集客から成約までの導線を、広告・SNS・Web・AIを横断して設計・実行します。</p>
+  </div>
+</div>
+
+<div class="dtl-wrap">
+<div class="container">
+  <div class="dtl-inner">
+
+    <figure class="dtl-hero fade">
+      <img src="images/service-marketing.jpg" alt="ノートパソコンで広告の分析データを確認する様子">
+    </figure>
+
+    <p class="dtl-intro fade">施策をひとつずつバラバラに走らせるのではなく、集客・認知・成約までの流れをひとつの導線として捉えるのがBloom Axisの広告コンサルティングです。現状の診断から施策の実行、月次の改善まで一貫して伴走し、成果につながる仕組みへ整えていきます。</p>
+
+    <section class="dtl-sec fade">
+      <div class="dtl-label-row">
+        <span class="dtl-label-line"></span>
+        <span class="dtl-en">Digital Advertising</span>
+      </div>
+      <h2>広告運用</h2>
+      <p class="dtl-copy">Meta Ads（Facebook / Instagram）とGoogle Ads（検索・P-MAX・YouTube）を中心に、広告の設計から出稿・改善まで一貫して対応します。ターゲットの解像度を高めることを最初のステップとし、ROAS・CPA・CPCをベースに週次でデータを確認しながら調整を重ねます。クリエイティブのA/Bテストも込みで対応し、出稿して終わりにしない運用を基本としています。</p>
+      <p class="dtl-tags-label">対応媒体</p>
+      <div class="dtl-tags">
+        <span class="dtl-tag">Meta Ads（Facebook / Instagram）</span>
+        <span class="dtl-tag">Google 検索広告</span>
+        <span class="dtl-tag">Google P-MAX</span>
+        <span class="dtl-tag">YouTube広告</span>
+        <span class="dtl-tag">LINE広告</span>
+      </div>
+    </section>
+
+    <section class="dtl-sec fade">
+      <div class="dtl-label-row">
+        <span class="dtl-label-line"></span>
+        <span class="dtl-en">SNS Marketing</span>
+      </div>
+      <h2>SNSマーケティング</h2>
+      <p class="dtl-copy">アカウントの目的とKPIを整理するところから始め、投稿の企画・制作・分析・改善までを一体で進めます。フォロワー数よりも「保存率」「プロフィール遷移率」「問い合わせ起点の数」を重視した設計が特徴です。投稿代行から月次レポートの共有まで、運用をまるごとお任せいただけます。</p>
+      <p class="dtl-tags-label">対応プラットフォーム</p>
+      <div class="dtl-tags">
+        <span class="dtl-tag">Instagram</span>
+        <span class="dtl-tag">X（旧Twitter）</span>
+        <span class="dtl-tag">TikTok</span>
+      </div>
+    </section>
+
+    <section class="dtl-sec fade">
+      <div class="dtl-label-row">
+        <span class="dtl-label-line"></span>
+        <span class="dtl-en">Web &amp; LP Production</span>
+      </div>
+      <h2>Webサイト・LP制作</h2>
+      <p class="dtl-copy">広告・SNSの受け皿として機能することを前提に、構成設計・コピーライティング・デザイン・実装まで一貫して対応します。「見た目がきれい」ではなく「問い合わせにつながる」ことを軸にした設計です。コーポレートサイト・LP・採用ページなど目的に合わせた制作が可能で、公開後の数値検証・改善サポートにも対応しています。</p>
+      <p class="dtl-tags-label">制作対象</p>
+      <div class="dtl-tags">
+        <span class="dtl-tag">コーポレートサイト</span>
+        <span class="dtl-tag">LP（ランディングページ）</span>
+        <span class="dtl-tag">採用ページ</span>
+        <span class="dtl-tag">サイトリニューアル</span>
+      </div>
+    </section>
+
+    <section class="dtl-sec fade">
+      <div class="dtl-label-row">
+        <span class="dtl-label-line"></span>
+        <span class="dtl-en">AI Integration</span>
+      </div>
+      <h2>AI活用支援</h2>
+      <p class="dtl-copy">ChatGPT・Claudeなどの生成AIを業務に取り入れるための支援です。「とりあえず入れてみた」で終わらせず、実際の業務フローに合わせてどう使うかを設計することを重視しています。広告コピーの生成・SNS投稿の自動化・議事録作成・提案書の下書きなど、具体的な活用シーンから一緒に整理します。個人向けのレクチャーからチーム研修・業務フロー設計まで対応しています。</p>
+      <p class="dtl-tags-label">使用ツール</p>
+      <div class="dtl-tags">
+        <span class="dtl-tag">ChatGPT</span>
+        <span class="dtl-tag">Claude</span>
+        <span class="dtl-tag">Canva AI</span>
+        <span class="dtl-tag">Adobe Firefly</span>
+        <span class="dtl-tag">Make</span>
+        <span class="dtl-tag">Zapier</span>
+        <span class="dtl-tag">Google Apps Script（GAS）</span>
+      </div>
+    </section>
+
+    <section class="dtl-sec fade">
+      <div class="dtl-label-row">
+        <span class="dtl-label-line"></span>
+        <span class="dtl-en">Consulting</span>
+      </div>
+      <h2>戦略立案・顧問</h2>
+      <p class="dtl-copy">現状の集客・認知・成約の流れを整理し、どこに課題があるか・何を優先すべきかを明確にします。広告・SNS・Webサイトを横断して分析するため、施策がバラバラで機能していない状態を整えることが得意です。単発の診断・戦略立案から、月次顧問としての継続的な関わりまで選べます。</p>
+      <p class="dtl-tags-label">対応内容</p>
+      <div class="dtl-tags">
+        <span class="dtl-tag">現状診断</span>
+        <span class="dtl-tag">戦略立案</span>
+        <span class="dtl-tag">実行支援</span>
+        <span class="dtl-tag">月次顧問</span>
+        <span class="dtl-tag">インハウス化支援</span>
+      </div>
+    </section>
+
+    <!-- ============ 進め方 ============ -->
+    <section class="dtl-sec fade">
+      <div class="dtl-label-row">
+        <span class="dtl-label-line"></span>
+        <span class="dtl-en">Flow</span>
+      </div>
+      <h2>進め方</h2>
+      <div class="flow-item">
+        <div class="flow-name">ヒアリング</div>
+        <div class="flow-desc">現状の課題・目標・これまでの取り組みを丁寧にお伺いします。</div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-name">現状診断</div>
+        <div class="flow-desc">広告・SNS・Webの数値と導線を横断して分析し、課題を特定します。</div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-name">戦略設計</div>
+        <div class="flow-desc">優先順位を整理し、何をどの順番でやるかの計画を立てます。</div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-name">実行</div>
+        <div class="flow-desc">広告運用・SNS・Web制作・AI活用を、必要な組み合わせで実施します。</div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-name">月次改善</div>
+        <div class="flow-desc">データをもとに毎月レポートを共有し、施策を調整し続けます。</div>
+      </div>
+    </section>
+
+    <p class="dtl-back fade"><a href="service.html" class="link-arrow">← 事業内容一覧へ戻る</a></p>
+
+  </div>
+</div>
+
+<!-- ============ お問い合わせ案内 ============ -->
+<section class="contact-guide">
+  <div class="container fade">
+    <span class="sec-label">Contact</span>
+    <h2>お問い合わせ</h2>
+    <p>現状の集客にお悩みの方も、何から手を付けるべきか分からない方も、まずはお気軽にご相談ください。初回のご相談は無料です。</p>
+    <div class="cta-actions">
+      <a href="https://lin.ee/6ksls3r" target="_blank" rel="noopener" class="line-btn"><svg width="16" height="16" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><rect width="40" height="40" rx="10" fill="#fff" fill-opacity="0.18"/><path d="M33 18.6c0-6.07-6.08-11-13.5-11S6 12.53 6 18.6c0 5.44 4.83 9.99 11.34 10.86.44.1 1.04.3 1.19.68.14.35.09.9.04 1.25l-.19 1.15c-.06.35-.27 1.37 1.2.75s7.93-4.67 10.82-7.99C32.1 23.18 33 21 33 18.6z" fill="white"/></svg>LINEで相談する</a>
+      <a href="contact.html" class="link-arrow">お問い合わせページへ →</a>
+    </div>
+  </div>
+</section>
+</div><!-- /.dtl-wrap -->
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => {
+      mx=e.clientX; my=e.clientY;
+      dot.style.left=mx+'px'; dot.style.top=my+'px';
+    });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3;
+      ring.style.left=rx+'px'; ring.style.top=ry+'px';
+      requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>

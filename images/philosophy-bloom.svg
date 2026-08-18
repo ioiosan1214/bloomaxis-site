@@ -1,0 +1,75 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 軸: 上下端がふわっと消える -->
+    <linearGradient id="axis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8CBD8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#F6A6BC" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FFEDF2" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#F6A6BC" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F8CBD8" stop-opacity="0"/>
+    </linearGradient>
+    <!-- 中央の光 -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF0F4" stop-opacity="0.9"/>
+      <stop offset="30%" stop-color="#F8CBD8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F8CBD8" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 花びら2トーン -->
+    <linearGradient id="pinkStrong" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#F291AC"/>
+      <stop offset="100%" stop-color="#F7BCCC"/>
+    </linearGradient>
+    <linearGradient id="pinkPale" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#F9D3DE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FDEBF0" stop-opacity="0.9"/>
+    </linearGradient>
+    <!-- 花びら形状: 桜らしい先割れ -->
+    <path id="sakura" d="M0,0 C55,-60 70,-165 38,-250 C22,-288 8,-296 0,-268 C-8,-296 -22,-288 -38,-250 C-70,-165 -55,-60 0,0 Z"/>
+    <path id="drift-petal" d="M0,0 C26,-16 44,-52 34,-88 C28,-110 8,-116 -2,-96 C-22,-104 -38,-88 -34,-60 C-30,-32 -18,-10 0,0 Z"/>
+    <filter id="soften" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="2.6"/></filter>
+    <filter id="dreamy" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+
+  <!-- 舞う花びら -->
+  <g fill="#F291AC">
+    <use href="#drift-petal" transform="translate(180,150) rotate(35) scale(1.3)" opacity="0.5" filter="url(#dreamy)"/>
+    <use href="#drift-petal" transform="translate(340,420) rotate(-50) scale(0.8)" opacity="0.65"/>
+    <use href="#drift-petal" transform="translate(150,700) rotate(110) scale(1.5)" opacity="0.4" filter="url(#dreamy)"/>
+    <use href="#drift-petal" transform="translate(420,930) rotate(70) scale(0.9)" opacity="0.55"/>
+    <use href="#drift-petal" transform="translate(300,1080) rotate(-15) scale(0.7)" opacity="0.45"/>
+    <use href="#drift-petal" transform="translate(560,240) rotate(160) scale(0.6)" opacity="0.5"/>
+    <use href="#drift-petal" transform="translate(1050,180) rotate(-70) scale(1.0)" opacity="0.55"/>
+    <use href="#drift-petal" transform="translate(1260,350) rotate(25) scale(1.4)" opacity="0.45" filter="url(#dreamy)"/>
+    <use href="#drift-petal" transform="translate(1430,560) rotate(95) scale(0.8)" opacity="0.6"/>
+    <use href="#drift-petal" transform="translate(1180,760) rotate(-120) scale(0.7)" opacity="0.5"/>
+    <use href="#drift-petal" transform="translate(1340,950) rotate(50) scale(1.2)" opacity="0.4" filter="url(#dreamy)"/>
+    <use href="#drift-petal" transform="translate(1080,1060) rotate(140) scale(0.8)" opacity="0.5"/>
+    <use href="#drift-petal" transform="translate(700,1100) rotate(-90) scale(0.6)" opacity="0.4"/>
+    <use href="#drift-petal" transform="translate(880,120) rotate(10) scale(0.55)" opacity="0.45"/>
+  </g>
+
+  <!-- シンボル本体 -->
+  <g transform="translate(800,590)">
+    <circle cx="0" cy="0" r="360" fill="url(#glow)"/>
+    <!-- 花: 8枚(濃淡交互) -->
+    <g filter="url(#soften)">
+      <use href="#sakura" transform="rotate(0)"    fill="url(#pinkStrong)" opacity="0.9"/>
+      <use href="#sakura" transform="rotate(180)"  fill="url(#pinkStrong)" opacity="0.9"/>
+      <use href="#sakura" transform="rotate(45)"   fill="url(#pinkPale)"/>
+      <use href="#sakura" transform="rotate(135)"  fill="url(#pinkPale)"/>
+      <use href="#sakura" transform="rotate(225)"  fill="url(#pinkPale)"/>
+      <use href="#sakura" transform="rotate(315)"  fill="url(#pinkPale)"/>
+      <use href="#sakura" transform="rotate(90)  scale(0.82)" fill="url(#pinkPale)" opacity="0.75"/>
+      <use href="#sakura" transform="rotate(270) scale(0.82)" fill="url(#pinkPale)" opacity="0.75"/>
+    </g>
+    <!-- 軸: 両端フェード -->
+    <rect x="-3" y="-560" width="6" height="1120" fill="url(#axis)"/>
+    <!-- 真珠 -->
+    <circle cx="0" cy="-500" r="15" fill="#F8CBD8"/>
+    <circle cx="0" cy="-452" r="8"  fill="#F8CBD8" opacity="0.85"/>
+    <circle cx="0" cy="500" r="15" fill="#F8CBD8"/>
+    <circle cx="0" cy="452" r="8"  fill="#F8CBD8" opacity="0.85"/>
+    <!-- 中心 -->
+    <circle cx="0" cy="0" r="10" fill="#FFF3F6"/>
+  </g>
+</svg>

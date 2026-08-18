@@ -1,0 +1,44 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow1" cx="30%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="rgba(155,89,182,0.3)"/>
+      <stop offset="100%" stop-color="rgba(13,13,26,0)"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="75%" cy="60%" r="45%">
+      <stop offset="0%" stop-color="rgba(255,107,157,0.25)"/>
+      <stop offset="100%" stop-color="rgba(13,13,26,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="#0d0d1a"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- 星 -->
+  <circle cx="150" cy="80" r="1.5" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="380" cy="50" r="1" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="620" cy="90" r="2" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="900" cy="40" r="1" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="1050" cy="100" r="1.5" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="200" cy="550" r="1" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="1100" cy="500" r="1.5" fill="rgba(255,255,255,0.4)"/>
+
+  <!-- KOI タイトル -->
+  <text x="80" y="260" font-family="Inter, serif, sans-serif" font-size="120" font-weight="900" fill="white" letter-spacing="-4" opacity="0.95">KOI</text>
+
+  <!-- ピンクのアクセント -->
+  <rect x="80" y="278" width="240" height="4" fill="#ff6b9d" opacity="0.9"/>
+
+  <!-- サブタイトル -->
+  <text x="80" y="340" font-family="Arial, sans-serif" font-size="30" fill="#ff6b9d" letter-spacing="1">&#24651;&#24859;&#25968;&#31192;&#34899;&#30456;&#24615;&#35�;&#26029;</text>
+
+  <!-- 説明 -->
+  <text x="80" y="400" font-family="Arial, sans-serif" font-size="20" fill="rgba(255,255,255,0.5)">&#29983;&#24180;&#26376;&#26085;&#12363;&#12425;&#23566;&#12365;&#20986;&#12377;&#12289;&#26412;&#24403;&#12398;&#30456;&#24615;&#12290;</text>
+
+  <!-- ハートの装飾 -->
+  <text x="1050" y="360" font-family="Arial, sans-serif" font-size="140" fill="rgba(255,107,157,0.08)" text-anchor="middle">&#9829;</text>
+
+  <!-- クレジット -->
+  <text x="1120" y="580" font-family="Inter, Arial, sans-serif" font-size="16" fill="rgba(255,255,255,0.25)" text-anchor="end">Powered by Bloom Axis合同会社</text>
+</svg>

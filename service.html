@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>事業内容 | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社の事業内容。広告コンサルティング・補助金申請支援・不動産・再生可能エネルギーの4つの領域でサービスを提供しています。">
+  <meta property="og:title" content="事業内容 | Bloom Axis合同会社">
+  <meta property="og:description" content="広告コンサル・補助金申請・不動産・再エネの4つの柱で、事業の成長導線を設計・実行します。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/service.html">
+  <link rel="canonical" href="https://bloomaxis.jp/service.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ 事業内容ページ固有スタイル ============ */
+
+    /* サービスラップ */
+    .svc-wrap { background: var(--bg-soft); padding: 64px 0 80px; }
+
+    /* 2カラム カードグリッド */
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    /* 偶数カードを下にずらしてスタガー */
+    .svc-card:nth-child(even) { margin-top: 56px; }
+
+    /* アイテム — ボックスなし、エディトリアル */
+    .svc-card {
+      background: transparent;
+      border: none;
+    }
+    .svc-card-link { display: block; color: inherit; }
+    .svc-card-link h2 { transition: color 0.25s; }
+    .svc-card-link:hover h2 { color: var(--pink-deep); }
+
+    /* 画像エリア */
+    .svc-card-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+    .svc-card-img img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    /* 左下ラベルの視認性確保用グラデーション */
+    .svc-card-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(13,27,61,0.55) 0%, rgba(13,27,61,0) 45%);
+    }
+    .svc-card-img-label {
+      position: absolute;
+      bottom: 18px;
+      left: 24px;
+      z-index: 1;
+      font-family: var(--font-en);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* テキストエリア */
+    .svc-card-body { padding: 20px 4px 0; }
+
+    .svc-label-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .svc-label-line {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--pink);
+      flex-shrink: 0;
+    }
+    .svc-en {
+      font-family: var(--font-en);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+    }
+    .svc-card h2 {
+      font-size: clamp(18px, 2.2vw, 24px);
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+    .svc-copy {
+      font-size: 13.5px;
+      color: var(--text-soft);
+      line-height: 2.0;
+      margin: 0 0 18px;
+    }
+
+    /* レスポンシブ */
+    @media (max-width: 860px) {
+      .svc-wrap { padding: 40px 0 56px; }
+      .svc-grid { grid-template-columns: 1fr; gap: 20px; }
+      .svc-card:nth-child(even) { margin-top: 0; }
+      /* スマホは画像を横長にトリミングして縦圧縮 */
+      .svc-card-img { aspect-ratio: 21 / 9; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html" class="active">事業内容</a>
+      <a href="philosophy.html">企業理念</a>
+      <a href="about.html">会社概要</a>
+      <a href="recruit.html">採用情報</a>
+      <a href="partnership.html">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ページヒーロー ============ -->
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">Services</span>
+    <h1>事業内容</h1>
+    <p class="lead">広告コンサル・補助金申請・不動産・再エネの4つの柱で、事業の成長導線を設計・実行します。</p>
+  </div>
+</div>
+
+<div class="svc-wrap">
+<div class="container">
+  <div class="svc-grid">
+
+    <!-- ============ 01 広告コンサルティング ============ -->
+    <article class="svc-card fade" id="marketing">
+      <a href="service-marketing.html" class="svc-card-link">
+        <div class="svc-card-img">
+          <img src="images/service-marketing.jpg" alt="ノートパソコンで広告の分析データを確認する様子" loading="lazy">
+          <span class="svc-card-img-label">Marketing &amp; Advertising</span>
+        </div>
+        <div class="svc-card-body">
+          <div class="svc-label-row">
+            <span class="svc-label-line"></span>
+            <span class="svc-en">Marketing &amp; Advertising</span>
+          </div>
+          <h2>広告コンサルティング</h2>
+          <p class="svc-copy">広告運用・SNS・Web制作・AI活用を横断し、集客から成約までの導線をひとつなぎで設計・実行します。</p>
+          <span class="link-arrow">詳しく見る →</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- ============ 02 補助金申請支援 ============ -->
+    <article class="svc-card fade" id="subsidies">
+      <a href="service-subsidy.html" class="svc-card-link">
+        <div class="svc-card-img">
+          <img src="images/service-subsidy.jpg" alt="補助金の申請書類を作成する様子" loading="lazy">
+          <span class="svc-card-img-label">Subsidy Consulting</span>
+        </div>
+        <div class="svc-card-body">
+          <div class="svc-label-row">
+            <span class="svc-label-line"></span>
+            <span class="svc-en">Subsidy Consulting</span>
+          </div>
+          <h2>補助金申請支援</h2>
+          <p class="svc-copy">補助金の選定・スケジュール設計から、事業計画書・申請書類の作成サポートまで一緒に進めます。</p>
+          <span class="link-arrow">詳しく見る →</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- ============ 03 不動産 ============ -->
+    <article class="svc-card fade" id="realestate">
+      <a href="service-realestate.html" class="svc-card-link">
+        <div class="svc-card-img">
+          <img src="images/service-realestate.jpg" alt="夕暮れの空に映える低層マンションの外観" loading="lazy">
+          <span class="svc-card-img-label">Real Estate</span>
+        </div>
+        <div class="svc-card-body">
+          <div class="svc-label-row">
+            <span class="svc-label-line"></span>
+            <span class="svc-en">Real Estate</span>
+          </div>
+          <h2>不動産</h2>
+          <p class="svc-copy">投資用不動産（一棟アパート・マンション）のご提案から、ローン相談・契約サポート、アフターフォローまで対応します。</p>
+          <span class="link-arrow">詳しく見る →</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- ============ 04 再生可能エネルギー ============ -->
+    <article class="svc-card fade" id="energy">
+      <a href="service-energy.html" class="svc-card-link">
+        <div class="svc-card-img">
+          <img src="images/service-energy.jpg" alt="太陽光パネルと家庭用蓄電池を設置した住宅" loading="lazy">
+          <span class="svc-card-img-label">Renewable Energy</span>
+        </div>
+        <div class="svc-card-body">
+          <div class="svc-label-row">
+            <span class="svc-label-line"></span>
+            <span class="svc-en">Renewable Energy</span>
+          </div>
+          <h2>再生可能エネルギー</h2>
+          <p class="svc-copy">家庭用蓄電池・太陽光発電の導入を、補助金活用プランの設計から施工手配まで一貫して支援します。</p>
+          <span class="link-arrow">詳しく見る →</span>
+        </div>
+      </a>
+    </article>
+
+  </div>
+</div>
+
+<!-- ============ お問い合わせ案内 ============ -->
+<section class="contact-guide">
+  <div class="container fade">
+    <span class="sec-label">Contact</span>
+    <h2>お問い合わせ</h2>
+    <p>各事業の詳細やご相談は、お問い合わせページよりご連絡ください。初回のご相談は無料です。</p>
+    <div class="cta-actions">
+      <a href="https://lin.ee/6ksls3r" target="_blank" rel="noopener" class="line-btn"><svg width="16" height="16" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><rect width="40" height="40" rx="10" fill="#fff" fill-opacity="0.18"/><path d="M33 18.6c0-6.07-6.08-11-13.5-11S6 12.53 6 18.6c0 5.44 4.83 9.99 11.34 10.86.44.1 1.04.3 1.19.68.14.35.09.9.04 1.25l-.19 1.15c-.06.35-.27 1.37 1.2.75s7.93-4.67 10.82-7.99C32.1 23.18 33 21 33 18.6z" fill="white"/></svg>LINEで相談する</a>
+      <a href="contact.html" class="link-arrow">お問い合わせページへ →</a>
+    </div>
+  </div>
+</section>
+</div><!-- /.svc-wrap -->
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => {
+      mx=e.clientX; my=e.clientY;
+      dot.style.left=mx+'px'; dot.style.top=my+'px';
+    });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3;
+      ring.style.left=rx+'px'; ring.style.top=ry+'px';
+      requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>

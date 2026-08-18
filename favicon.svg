@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Bloom Axis シンボル: 花びらが放射状に広がるマーク -->
+  <g transform="translate(32,32)">
+    <ellipse rx="7.5" ry="21" fill="#F28BA7" transform="rotate(0)"/>
+    <ellipse rx="7.5" ry="21" fill="#0D1B3D" transform="rotate(45)" opacity="0.92"/>
+    <ellipse rx="7.5" ry="21" fill="#E6E8EB" transform="rotate(90)"/>
+    <ellipse rx="7.5" ry="21" fill="#FFB6C9" transform="rotate(135)"/>
+    <circle r="5.5" fill="#0D1B3D"/>
+    <circle r="2" cy="-1" fill="#F28BA7"/>
+  </g>
+</svg>

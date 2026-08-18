@@ -1,0 +1,39 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0L0 0L0 60" fill="none" stroke="rgba(242,139,167,0.06)" stroke-width="0.5"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060E17"/>
+      <stop offset="100%" stop-color="#0D1B3D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- アクセントライン -->
+  <rect x="0" y="0" width="4" height="630" fill="#F28BA7" opacity="0.7"/>
+  <rect x="0" y="626" width="1200" height="4" fill="#F28BA7" opacity="0.3"/>
+
+  <!-- ロゴ -->
+  <text x="80" y="300" font-family="Inter, Arial, sans-serif" font-size="100" font-weight="900" fill="white" letter-spacing="-3">Bloom</text>
+  <text x="80" y="390" font-family="Inter, Arial, sans-serif" font-size="100" font-weight="900" fill="#F28BA7" letter-spacing="-3">Axis</text>
+
+  <!-- アクセントバー -->
+  <rect x="80" y="408" width="460" height="3" fill="#F28BA7" opacity="0.8"/>
+
+  <!-- キャッチコピー -->
+  <text x="80" y="460" font-family="Arial, sans-serif" font-size="24" fill="rgba(255,255,255,0.55)" letter-spacing="1">本質を見抜き、成果へ変える。</text>
+
+  <!-- サービス説明 -->
+  <text x="80" y="510" font-family="Arial, sans-serif" font-size="20" fill="rgba(255,255,255,0.35)">SNS / Web / AI Marketing Partner</text>
+
+  <!-- 会社名 -->
+  <text x="1120" y="580" font-family="Inter, Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.3)" text-anchor="end">Bloom Axis合同会社</text>
+
+  <!-- 右上の装飾 -->
+  <circle cx="1100" cy="100" r="200" fill="rgba(242,139,167,0.04)"/>
+  <circle cx="1100" cy="100" r="120" fill="rgba(242,139,167,0.04)"/>
+</svg>

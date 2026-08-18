@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パートナーシップ | Bloom Axis合同会社</title>
+  <meta name="description" content="Bloom Axis合同会社の法人パートナー募集。紹介・案件協業・OEMなど、企業間連携のご相談をお待ちしています。">
+  <meta property="og:title" content="パートナーシップ | Bloom Axis合同会社">
+  <meta property="og:description" content="一緒にできることがありそうなら、まず話しましょう。Bloom Axisでは法人パートナーを募集しています。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bloomaxis.jp/partnership.html">
+  <link rel="canonical" href="https://bloomaxis.jp/partnership.html">
+  <meta property="og:image" content="https://bloomaxis.jp/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ============ パートナーシップページ固有スタイル ============ */
+
+    /* オープニング */
+    .partner-intro { background: var(--white); }
+    .partner-intro-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .partner-intro-grid { grid-template-columns: 1fr; gap: 24px; }
+      .partner-photo { aspect-ratio: 21 / 9; }
+      .partner-photo img { height: 100%; object-fit: cover; }
+      .partner-intro-body br { display: none; }
+      .partner-types br, .partner-flow br, .partner-cta-sec br { display: none; }
+    }
+    .partner-photo {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .partner-photo img { width: 100%; display: block; }
+    .partner-intro-body {
+      max-width: 740px;
+    }
+    .partner-intro-body p {
+      font-size: 15.5px;
+      color: var(--text-soft);
+      line-height: 2.4;
+      margin-bottom: 20px;
+    }
+    .partner-intro-body p:last-child { margin-bottom: 0; }
+    .partner-intro-body strong { color: var(--navy); font-weight: 700; }
+
+    /* 連携タイプ */
+    .partner-types { background: var(--bg-soft); }
+    .ptype-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+    .ptype-item {
+      background: transparent;
+      padding: 48px 4px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      column-gap: 56px;
+      align-items: start;
+    }
+    .ptype-left {}
+    .ptype-en {
+      display: block;
+      font-family: var(--font-en);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 8px;
+    }
+    .ptype-item h3 {
+      font-size: clamp(17px, 2vw, 21px);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-bottom: 16px;
+      word-break: keep-all;
+    }
+    .ptype-right {}
+    .ptype-desc {
+      font-size: 14.5px;
+      color: var(--text-soft);
+      line-height: 2.1;
+      margin-bottom: 24px;
+    }
+    .ptype-fit-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      opacity: 0.5;
+      margin-bottom: 10px;
+    }
+    .ptype-fit {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .ptype-fit li {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.7;
+      padding-left: 18px;
+      position: relative;
+    }
+    .ptype-fit li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--pink);
+      font-size: 12px;
+    }
+
+    /* 連携の進め方 */
+    .partner-flow { background: var(--white); }
+    .flow-steps {
+      display: flex;
+      flex-direction: column;
+      max-width: 680px;
+      margin-top: 8px;
+    }
+    .flow-step {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      column-gap: 20px;
+      align-items: start;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .flow-step:last-child { border-bottom: none; }
+    .flow-num {
+      font-family: var(--font-en);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--pink);
+      padding-top: 3px;
+    }
+    .flow-body h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .flow-body p {
+      font-size: 13.5px;
+      color: var(--text-soft);
+      line-height: 1.85;
+    }
+
+    /* CTA */
+    .partner-cta-sec { background: var(--bg-soft); }
+    .partner-cta-inner {
+      max-width: 680px;
+    }
+    .partner-cta-inner p {
+      font-size: 14.5px;
+      color: var(--text-soft);
+      line-height: 2.0;
+      margin-bottom: 32px;
+    }
+    .partner-cta-inner .btn-primary {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 14px 36px;
+      border-radius: 6px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .partner-cta-inner .btn-primary:hover {
+      background: #1a2e5a;
+      transform: translateY(-2px);
+    }
+
+    /* レスポンシブ */
+    @media (max-width: 860px) {
+      .ptype-item {
+        grid-template-columns: 1fr;
+        padding: 28px 0;
+        gap: 18px;
+      }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+</head>
+<body>
+<div id="page-curtain"></div>
+
+<!-- ============ ヘッダー ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bloom Axis トップページ">
+      <img src="logo.png" alt="Bloom Axis" style="height:48px;">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="globalNav">
+      <a href="index.html">ホーム</a>
+      <a href="service.html">事業内容</a>
+      <a href="philosophy.html">企業理念</a>
+      <a href="about.html">会社概要</a>
+      <a href="recruit.html">採用情報</a>
+      <a href="partnership.html" class="active">パートナーシップ</a>
+      <a href="contact.html" class="nav-contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ページヒーロー ============ -->
+<div class="page-hero">
+  <div class="container">
+    <span class="sec-label">Partnership</span>
+    <h1>パートナーシップ</h1>
+    <p class="lead">企業・法人として連携できることを探しています。「一緒にできそう」の段階でご連絡ください。</p>
+  </div>
+</div>
+
+<!-- ============ 企業パートナーへのメッセージ ============ -->
+<section class="partner-intro" id="message">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Message</span>
+      <h2 class="sec-title">法人パートナーへのメッセージ</h2>
+    </div>
+    <div class="partner-intro-grid">
+    <div class="partner-intro-body fade">
+      <p>Bloom Axisは、マーケティング・広告・Web・AI活用を軸に動いている会社ですが、<br><strong>一社でできることには限りがある</strong>と思っています。</p>
+      <p>だからこそ、得意分野が異なる企業との連携を大切にしています。<br>紹介・協業・OEMなど、形は問いません。<br>「こんな連携ができるかもしれない」という段階のご連絡も歓迎です。</p>
+      <p>まずは話してみましょう。</p>
+    </div>
+    <div class="partner-photo fade">
+      <img src="images/partner.jpg" alt="東京の街並みを望む打ち合わせテーブル" loading="lazy">
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 連携タイプ ============ -->
+<section class="partner-types" id="types">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Types</span>
+      <h2 class="sec-title">連携のかたち</h2>
+    </div>
+
+    <div class="ptype-list">
+
+      <!-- 紹介・リファラル -->
+      <div class="ptype-item fade">
+        <div class="ptype-left">
+          <span class="ptype-en">Referral</span>
+          <h3>紹介・リファラル連携</h3>
+        </div>
+        <div class="ptype-right">
+          <p class="ptype-desc">自社クライアントへの対応領域外の支援が必要になった際、Bloom Axisをご紹介いただく形の連携です。<br>逆に、Bloom Axisのクライアントから貴社の専門領域へご紹介することも積極的に行います。</p>
+          <p class="ptype-fit-title">こんな企業様と連携したい</p>
+          <ul class="ptype-fit">
+            <li>税理士・社労士・中小企業診断士など士業事務所</li>
+            <li>IT導入支援・DXコンサル会社</li>
+            <li>採用・HR支援会社</li>
+            <li>クライアントとの長期的な関係を大切にしている会社</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 案件協業 -->
+      <div class="ptype-item fade">
+        <div class="ptype-left">
+          <span class="ptype-en">Collaboration</span>
+          <h3>案件協業・分業</h3>
+        </div>
+        <div class="ptype-right">
+          <p class="ptype-desc">貴社が受注した案件の一部をBloom Axisに委託いただくか、または逆にBloom Axisの案件に貴社が参画いただく形の協業です。<br>得意領域を持ち寄り、より質の高い成果をクライアントに届けることを目的としています。</p>
+          <p class="ptype-fit-title">こんな企業様と連携したい</p>
+          <ul class="ptype-fit">
+            <li>Web制作会社・デザイン会社（マーケ戦略が手薄な場合）</li>
+            <li>システム開発会社（フロントエンドのUI/UX・集客が必要な場合）</li>
+            <li>コンテンツ制作・動画制作会社</li>
+            <li>広告代理店（特定媒体の運用を外注したい場合）</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- OEM・ホワイトラベル -->
+      <div class="ptype-item fade">
+        <div class="ptype-left">
+          <span class="ptype-en">OEM / White Label</span>
+          <h3>OEM・ホワイトラベル</h3>
+        </div>
+        <div class="ptype-right">
+          <p class="ptype-desc">Bloom Axisのサービス（広告運用・SNS運用・AI活用支援など）を貴社ブランドで提供したい企業様、または貴社サービスをBloom Axisが代理提供するケースを想定しています。<br>リソース拡充や新サービス展開をお考えの際にご相談ください。</p>
+          <p class="ptype-fit-title">こんな企業様と連携したい</p>
+          <ul class="ptype-fit">
+            <li>自社にマーケ機能を持ちたいが内製化が難しいIT/SaaS企業</li>
+            <li>クライアントに付加価値サービスを追加したい会社</li>
+            <li>既存リソースでは対応しきれない案件が増えてきている会社</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 連携の進め方 ============ -->
+<section class="partner-flow" id="flow">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Process</span>
+      <h2 class="sec-title">連携の進め方</h2>
+    </div>
+
+    <div class="flow-steps fade">
+      <div class="flow-step">
+        <div class="flow-num">01</div>
+        <div class="flow-body">
+          <h3>お問い合わせフォームからご連絡</h3>
+          <p>「パートナーシップについて」としてご連絡ください。<br>どんな連携が考えられるか、現時点での考えを簡単に教えていただければ十分です。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">02</div>
+        <div class="flow-body">
+          <h3>オンラインで話す（30〜45分）</h3>
+          <p>お互いの事業内容・強み・クライアント層を共有します。<br>連携の具体的な形を一緒に考えます。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">03</div>
+        <div class="flow-body">
+          <h3>連携内容・条件の合意</h3>
+          <p>紹介料・業務範囲・契約形態など、お互いにとって無理のない形を決めます。<br>小さく始めて、実績を見ながら広げることも歓迎です。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ お問い合わせ ============ -->
+<section class="partner-cta-sec">
+  <div class="container">
+    <div class="sec-head fade">
+      <span class="sec-label">Contact</span>
+      <h2 class="sec-title">まずはご連絡ください</h2>
+    </div>
+    <div class="partner-cta-inner fade">
+      <p>「うちと合うかどうか分からない」という段階でも大丈夫です。<br>話してみないと分からないことの方が多いので、まずはお気軽にご連絡ください。</p>
+      <a href="contact.html" class="btn-primary">お問い合わせフォームへ →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ フッター ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="Bloom Axis トップページ">
+          <img src="logo.png" alt="Bloom Axis">
+        </a>
+        <p>可能性に、成長の軸を。<br>広告コンサル・補助金申請・不動産・再エネ</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="index.html">ホーム</a>
+          <a href="service.html">事業内容</a>
+          <a href="philosophy.html">企業理念</a>
+          <a href="about.html">会社概要</a>
+          <a href="recruit.html">採用情報</a>
+          <a href="partnership.html">パートナーシップ</a>
+          <a href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="service-marketing.html">広告コンサルティング</a>
+          <a href="service-subsidy.html">補助金申請支援</a>
+          <a href="service-realestate.html">不動産</a>
+          <a href="service-energy.html">再生可能エネルギー</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="philosophy.html#philosophy">企業理念</a>
+          <a href="philosophy.html#values">行動指針</a>
+          <a href="about.html#company">会社情報</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Bloom Axis LLC. All rights reserved.</p>
+      <p class="footer-tagline-en">Bloom your potential, with an axis.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('globalNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+  (function() {
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    if (!dot || !ring || window.matchMedia('(hover:none)').matches) return;
+    let mx=-100,my=-100,rx=-100,ry=-100;
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
+    (function loop(){ rx+=(mx-rx)*0.3; ry+=(my-ry)*0.3; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+    });
+  })();
+</script>
+<script src="transitions.js"></script>
+</body>
+</html>
